@@ -100,12 +100,6 @@ parameters:
           zh_Hans: Google Gemini 4 Carbon
           pt_BR: Google Gemini 4 Carbon
           ja_JP: Google Gemini 4 Carbon
-      - value: google/gemini-4-argon
-        label:
-          en_US: Google Gemini 4 Argon
-          zh_Hans: Google Gemini 4 Argon
-          pt_BR: Google Gemini 4 Argon
-          ja_JP: Google Gemini 4 Argon
       - value: google/gemini-4-neon
         label:
           en_US: Google Gemini 4 Neon
