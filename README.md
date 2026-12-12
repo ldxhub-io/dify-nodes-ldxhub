@@ -144,6 +144,8 @@ The model lineup is maintained dynamically on the LDX hub side, but the plugin e
 
 **Version 0.0.27:** The Gemini 4 Argon option was removed because LDX hub retires that model on 2026-12-08. Workflows that use Gemini 4 Argon need to select another model, such as its successor, Gemini 4 Carbon.
 
+**Version 0.0.28:** GPT-6.3 Astra was added. The GPT-6.2 Astra option was removed because LDX hub retires that model on 2026-12-26. Workflows that use GPT-6.2 Astra need to select another model, such as its successor, GPT-6.3 Astra. The Azure-hosted GPT-6.2 Astra option remains.
+
 ## Long-Running Jobs
 
 The plugin polls the LDX hub API for job completion. For typical workloads this is sufficient — the BERT paper benchmark above completed in about 4 minutes.
