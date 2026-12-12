@@ -46,12 +46,12 @@ parameters:
     llm_description: "The AI model identifier to use for translation refinement"
     form: form
     options:
-      - value: openai/gpt-6.2-astra
+      - value: openai/gpt-6.3-astra
         label:
-          en_US: OpenAI GPT-6.2 Astra
-          zh_Hans: OpenAI GPT-6.2 Astra
-          pt_BR: OpenAI GPT-6.2 Astra
-          ja_JP: OpenAI GPT-6.2 Astra
+          en_US: OpenAI GPT-6.3 Astra
+          zh_Hans: OpenAI GPT-6.3 Astra
+          pt_BR: OpenAI GPT-6.3 Astra
+          ja_JP: OpenAI GPT-6.3 Astra
       - value: openai/gpt-6.2-sol
         label:
           en_US: OpenAI GPT-6.2 Sol
