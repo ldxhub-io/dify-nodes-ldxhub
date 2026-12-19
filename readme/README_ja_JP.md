@@ -123,7 +123,7 @@ API キーは Dify によって暗号化（PKCS1_OAEP）されてワークスペ
 両ツールとも以下のプロバイダーのモデルに対応しています。
 
 - OpenAI GPT シリーズ（フラッグシップから軽量系まで、Azure 経由含む）
-- Google Gemini シリーズ（Carbon、Neon、Hydrogen、Flash-Lite）
+- Google Gemini シリーズ（Carbon、Neon、Helium、Flash-Lite）
 - Anthropic Claude シリーズ（Fable、Opus、Sonnet、Haiku）
 - Amazon Nova（Bedrock 経由）
 - xAI Grok
@@ -143,6 +143,8 @@ API キーは Dify によって暗号化（PKCS1_OAEP）されてワークスペ
 **バージョン 0.0.27:** LDX hub が 2026-12-08 に Gemini 4 Argon の提供を終えるので、その選択肢を外しました。Gemini 4 Argon を使っているワークフローは、後継の Gemini 4 Carbon などに選び直してください。
 
 **バージョン 0.0.28:** GPT-6.3 Astra を足しました。LDX hub が 2026-12-26 に GPT-6.2 Astra の提供を終えるので、その選択肢を外しました。GPT-6.2 Astra を使っているワークフローは、後継の GPT-6.3 Astra などに選び直してください。Azure 経由の GPT-6.2 Astra の選択肢は残ります。
+
+**バージョン 0.0.29:** Gemini Helium と、Azure 経由の GPT-6.3 Astra を追加しました。LDX hub が 2026-12-31 に Azure 経由の GPT-6.2 Astra の、2027-01-02 に Gemini 4 Hydrogen の提供を終えるので、それらの選択肢を削除しました。これらのモデルを使っているワークフローは、後継の Azure 経由の GPT-6.3 Astra や Gemini Helium などに選び直してください。
 
 ## 長時間ジョブ
 

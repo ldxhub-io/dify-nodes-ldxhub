@@ -125,7 +125,7 @@ Your API key is encrypted by Dify (PKCS1_OAEP) and stored within your workspace.
 Both tools currently support models from:
 
 - OpenAI GPT series (flagship to lightweight variants, including Azure-hosted)
-- Google Gemini series (Carbon, Neon, Hydrogen, and Flash-Lite)
+- Google Gemini series (Carbon, Neon, Helium, and Flash-Lite)
 - Anthropic Claude series (Fable, Opus, Sonnet, and Haiku)
 - Amazon Nova (Bedrock)
 - xAI Grok
@@ -145,6 +145,8 @@ The model lineup is maintained dynamically on the LDX hub side, but the plugin e
 **Version 0.0.27:** The Gemini 4 Argon option was removed because LDX hub retires that model on 2026-12-08. Workflows that use Gemini 4 Argon need to select another model, such as its successor, Gemini 4 Carbon.
 
 **Version 0.0.28:** GPT-6.3 Astra was added. The GPT-6.2 Astra option was removed because LDX hub retires that model on 2026-12-26. Workflows that use GPT-6.2 Astra need to select another model, such as its successor, GPT-6.3 Astra. The Azure-hosted GPT-6.2 Astra option remains.
+
+**Version 0.0.29:** Gemini Helium and the Azure-hosted GPT-6.3 Astra were added. The Azure-hosted GPT-6.2 Astra and Gemini 4 Hydrogen options were removed because LDX hub retires those models on 2026-12-31 and 2027-01-02, respectively. Workflows that use them need to select another model, such as their successors, the Azure-hosted GPT-6.3 Astra and Gemini Helium.
 
 ## Long-Running Jobs
 

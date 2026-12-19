@@ -70,12 +70,12 @@ parameters:
           zh_Hans: OpenAI GPT-6 Luna
           pt_BR: OpenAI GPT-6 Luna
           ja_JP: OpenAI GPT-6 Luna
-      - value: azure/gpt-6.2-astra
+      - value: azure/gpt-6.3-astra
         label:
-          en_US: Azure OpenAI GPT-6.2 Astra
-          zh_Hans: Azure OpenAI GPT-6.2 Astra
-          pt_BR: Azure OpenAI GPT-6.2 Astra
-          ja_JP: Azure OpenAI GPT-6.2 Astra
+          en_US: Azure OpenAI GPT-6.3 Astra
+          zh_Hans: Azure OpenAI GPT-6.3 Astra
+          pt_BR: Azure OpenAI GPT-6.3 Astra
+          ja_JP: Azure OpenAI GPT-6.3 Astra
       - value: azure/gpt-6.2-sol
         label:
           en_US: Azure OpenAI GPT-6.2 Sol
@@ -106,12 +106,12 @@ parameters:
           zh_Hans: Google Gemini 4 Neon
           pt_BR: Google Gemini 4 Neon
           ja_JP: Google Gemini 4 Neon
-      - value: google/gemini-4-hydrogen
+      - value: google/gemini-helium
         label:
-          en_US: Google Gemini 4 Hydrogen
-          zh_Hans: Google Gemini 4 Hydrogen
-          pt_BR: Google Gemini 4 Hydrogen
-          ja_JP: Google Gemini 4 Hydrogen
+          en_US: Google Gemini Helium
+          zh_Hans: Google Gemini Helium
+          pt_BR: Google Gemini Helium
+          ja_JP: Google Gemini Helium
       - value: google/gemini-3.5-flash-lite
         label:
           en_US: Google Gemini 3.5 Flash-Lite
